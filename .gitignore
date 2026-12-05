@@ -4,6 +4,7 @@ tests/.esphome/
 secrets.yaml
 tests/secrets.yaml
 tools/.venv
+homewizard-original-bootlog.txt
 
 # Python bytecode cache from ESPHome's codegen import of components/
 __pycache__/
